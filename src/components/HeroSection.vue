@@ -31,21 +31,22 @@ onMounted(() => {
 <template>
   <section id="home" class="hero section-shell">
     <div class="hero-content">
-      <h1 class="hero-name">Jahanzaib<br />Zafar</h1>
+      <h1 class="hero-name">Muhammad<br />Rizwan</h1>
       <p class="hero-tagline">
-        Senior Full Stack Engineer specializing in resilient Laravel backend architecture,
-        high-concurrency Node.js REST APIs, and reactive Vue.js &amp; React interfaces for mission-critical enterprise systems.
+        Full-Stack Laravel Developer building ERP and B2B SaaS systems — ERP modules,
+        school management, site-survey apps, and AI-integrated products with Laravel,
+        Vue.js, Inertia.js, and Docker.
       </p>
       <div class="hero-meta">
-        <span>Senior Full Stack Engineer</span>
+        <span>Full-Stack Laravel Developer</span>
         <span class="hero-meta-dot"></span>
-        <span>5+ Years Experience</span>
+        <span>2+ Years Experience</span>
         <span class="hero-meta-dot"></span>
-        <span>3 Corporate Roles + Lead Freelance</span>
+        <span>ERP &amp; B2B SaaS</span>
       </div>
       <div class="hero-actions">
         <button class="btn btn-primary" @click="scrollToWork">See My Work</button>
-        <a class="btn btn-outline" :href="`${base}jahanzaib-developer.pdf`" download="Jahanzaib-Zafar-CV.pdf">Download CV</a>
+        <a class="btn btn-outline" :href="`${base}muhammad-rizwan-developer.pdf`" download="Muhammad-Rizwan-CV.pdf">Download CV</a>
         <button class="btn btn-outline" @click="scrollToContact">Get in Touch</button>
       </div>
     </div>
@@ -56,7 +57,7 @@ onMounted(() => {
         <figure class="hero-photo-frame">
           <img
             :src="`${base}profile-pic-nobg.png`"
-            alt="Jahanzaib Zafar — Senior Full Stack Engineer"
+            alt="Muhammad Rizwan — Full-Stack Laravel Developer"
             width="360"
             height="450"
             loading="eager"
@@ -65,7 +66,7 @@ onMounted(() => {
         </figure>
         <div class="hero-badge-float">
           <span class="hero-badge-dot"></span>
-          <span class="hero-badge-text">Available for Senior Roles &amp; Contracts</span>
+          <span class="hero-badge-text">Available for Laravel / ERP Roles</span>
         </div>
       </div>
     </div>

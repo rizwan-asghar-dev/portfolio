@@ -29,16 +29,18 @@ onMounted(() => {
 
       <div class="about-text reveal reveal-delay-1">
         <p>
-          As a senior full-stack engineer, I bridge high-level domain objectives with low-level execution integrity.
-          I deconstruct complex business logic, identify systemic bottlenecks, and design decoupled, maintainable software architectures engineered for fault tolerance, security, and long-term scalabilty.
+          As a full-stack Laravel developer, I build ERP and B2B SaaS systems that businesses
+          rely on every day. I take complex business requirements — finance, HR, school
+          management, field surveys, marketing analytics — and turn them into reliable,
+          maintainable software with clean database design, secure APIs, and clear workflows.
         </p>
         <p>
-          My technical foundation centers around <strong>Laravel, PHP, and Node.js microservices</strong> on the backend, complemented by <strong>Vue.js, React, and Next.js</strong> on the frontend, with <strong>MySQL, MongoDB, and Redis</strong> powering data layers. I specialize in Stripe payment gateway orchestration, custom multi-tenant portal development, devops server provisioning (cPanel/WHM/Plesk/Docker), and bulletproof REST API integrations.
+          My technical foundation centers around <strong>Laravel and PHP</strong> on the backend, complemented by <strong>Vue.js and Inertia.js</strong> on the frontend, with <strong>MySQL and PostgreSQL</strong> powering data layers. I build ERP modules including HRM, integrate Stripe payments and Laravel Sanctum authentication, and integrate LLMs (DeepSeek, OpenAI, Grok) into real products — including the Reports and LMS AI modules for a school management system, a site-survey app, and a 16-module news platform redesign.
         </p>
       </div>
 
       <div class="about-highlight reveal reveal-delay-2">
-        I don't ship throwaway prototypes. I engineer resilient, battle-tested production platforms built to scale.
+        I don't ship throwaway prototypes. I build reliable production platforms that businesses can run on.
       </div>
     </div>
   </section>

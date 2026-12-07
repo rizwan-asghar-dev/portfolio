@@ -4,15 +4,15 @@ import { onMounted, ref } from 'vue';
 const sectionRef = ref(null);
 const base = import.meta.env.BASE_URL;
 
-const email = 'jahanzaibryk2020@gmail.com';
+const email = 'rizwandnp266@gmail.com';
+const phone = '0346-0479354';
 const whatsappUrl =
-  'https://wa.me/923067648159?text=Hi%20Jahanzaib%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.';
-const cvUrl = `${base}jahanzaib-developer.pdf`;
+  'https://wa.me/923460479354?text=Hi%20Muhammad%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.';
+const cvUrl = `${base}muhammad-rizwan-developer.pdf`;
 
 const links = [
-  { label: 'LinkedIn', url: 'https://linkedin.com/in/jahanzaibzafar', icon: 'in' },
-  { label: 'GitHub', url: 'https://github.com/jhanzaibgithub', icon: 'GH' },
-  { label: 'Upwork', url: 'https://www.upwork.com/freelancers/jahanzaibzafar01?mp_source=share', icon: 'Up' },
+  { label: 'LinkedIn', url: 'https://www.linkedin.com/in/m-rizwan-php-laravel-dev/', icon: 'in' },
+  { label: 'GitHub', url: 'https://github.com/rizwan-asghar-dev', icon: 'GH' },
   { label: 'WhatsApp', url: whatsappUrl, icon: 'WA' },
 ];
 
@@ -97,8 +97,15 @@ onMounted(() => {
         <span class="section-label">Contact</span>
         <h2 class="section-heading contact-heading">Let's work <em>together</em></h2>
         <p class="contact-text">
-          Looking to hire a senior full-stack developer, discuss a software engineering role, or build a high-performance web platform? Let's connect.
+          Looking for a Laravel / ERP Developer — on-site, hybrid or remote — or to discuss a software engineering role? Let's connect. I'm based in Rawalpindi, Pakistan.
         </p>
+
+        <a class="contact-email" :href="`tel:+923460479354`" aria-label="Call Muhammad Rizwan">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          {{ phone }}
+        </a>
 
         <a class="contact-email" :href="`mailto:${email}`" aria-label="Send direct email">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -123,7 +130,7 @@ onMounted(() => {
           </a>
         </div>
 
-        <a class="contact-cv" :href="cvUrl" download="Jahanzaib-Zafar-CV.pdf">
+        <a class="contact-cv" :href="cvUrl" download="Muhammad-Rizwan-CV.pdf">
           ↓ Download CV
         </a>
       </div>

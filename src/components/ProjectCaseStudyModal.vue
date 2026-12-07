@@ -164,7 +164,7 @@ onBeforeUnmount(() => {
 
             <div class="cs-sidebar-card cs-cta-card">
               <h4>Building a Product?</h4>
-              <p>Need senior full-stack development, API architecture, or custom SaaS execution?</p>
+              <p>Need Laravel / ERP development, API architecture, or custom B2B SaaS execution?</p>
               <a href="#contact" @click="handleClose" class="btn btn-primary btn-block">Let's Discuss Your Project</a>
             </div>
           </aside>

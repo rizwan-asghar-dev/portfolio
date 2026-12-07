@@ -1,6 +1,8 @@
-# Jahanzaib Zafar Portfolio
+# Muhammad Rizwan Portfolio
 
-Premium Vue 3 + Vite single-page portfolio with a custom canvas galaxy background, GSAP scroll animations, bento project grid, skills, experience timeline, and static GitHub Pages deployment.
+Premium Vue 3 + Vite single-page portfolio with a custom canvas galaxy background, GSAP scroll animations, project case studies, skills, experience timeline, and static GitHub Pages deployment.
+
+Muhammad Rizwan — Full-Stack Laravel Developer, ERP & B2B SaaS, Rawalpindi, Pakistan.
 
 ## Local Setup
 
@@ -15,6 +17,18 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+## Contact Form
+
+The contact form (`api/contact.js`) sends mail via SMTP using environment variables only:
+
+- `SMTP_HOST` (default `smtp.gmail.com`)
+- `SMTP_PORT` (default `465`)
+- `SMTP_USER`
+- `SMTP_PASS`
+- `SMTP_TO`
+
+Set `SMTP_USER`, `SMTP_PASS` and `SMTP_TO` in Vercel (or your hosting environment). The form will not send mail until they are set.
 
 ## GitHub Pages Deploy
 

@@ -25,9 +25,9 @@ onMounted(() => {
   <div class="preloader" :class="{ 'preloader-hidden': isLoaded }" aria-hidden="true">
     <div class="preloader-content">
       <div class="preloader-brand">
-        <span class="preloader-monogram">JZ</span>
-        <span class="preloader-name">Jahanzaib Zafar</span>
-        <span class="preloader-sub">Senior Full Stack Engineer</span>
+        <span class="preloader-monogram">MR</span>
+        <span class="preloader-name">Muhammad Rizwan</span>
+        <span class="preloader-sub">Full-Stack Laravel Developer</span>
       </div>
 
       <div class="preloader-bar-wrapper">

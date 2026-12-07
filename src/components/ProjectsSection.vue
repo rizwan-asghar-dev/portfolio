@@ -2,7 +2,6 @@
 import { onMounted, ref } from 'vue';
 import ProjectCaseStudyModal from './ProjectCaseStudyModal.vue';
 
-const base = import.meta.env.BASE_URL;
 const sectionRef = ref(null);
 
 const activeModalProject = ref(null);
@@ -20,377 +19,165 @@ function closeCaseStudy() {
 
 const projects = [
   {
-    id: 'codehunter',
-    title: 'CodeHunter',
+    id: 'radisson-erp',
+    title: 'Radisson BLU Islamabad – Custom ERP Platform',
     number: '01',
-    category: 'Gamification SaaS',
-    tagline: 'Explore real places, scan QR checkpoints & climb leaderboards',
-    url: 'https://codehunter.dcodax.net/',
-    heroImage: `${base}portfolio-assets/codehunter/codehunter-home.png`,
-    thumbnail: `${base}portfolio-assets/codehunter/codehunter-home.png`,
+    category: 'ERP System',
+    tagline: 'Custom ERP platform for Radisson BLU Islamabad — HRM, payments, and operations',
+    url: 'https://radissonbluislamabad.com/',
     overview:
-      'CodeHunter is a location-based gamification platform that turns physical destinations into interactive QR code adventures. Explorers scan real-world checkpoints, earn points, and climb leaderboards while venue managers analyze visitor engagement metrics.',
+      'Radisson BLU Islamabad – Custom ERP Platform is an enterprise resource planning system built for the hotel, covering HRM and core business operations with secure payments and API authentication.',
     productWorkflow:
-      'Explorers browse active locations on the web app, visit real-world checkpoints, scan unique QR codes to collect points, and track their weekly ranking on live leaderboards. Destination managers use the administrative portal to configure locations, monitor daily scan telemetry, and analyze peak activity times.',
+      'Staff and managers use the ERP to run HR and operational workflows, while Stripe handles payments and Laravel Sanctum secures API access for SPA and mobile integrations.',
     problem:
-      'Destinations and venue managers needed a scalable way to incentivize physical exploration, increase visitor dwell time, and measure real-world foot traffic.',
+      'The hotel needed a custom ERP system that matched its own HR and operational workflows, instead of a generic off-the-shelf system.',
     solution:
-      'Engineered an API-driven Next.js web application paired with a high-concurrency Node.js backend. Built one-time QR scan validation rules, live leaderboard calculation logic, and an administrative telemetry analytics dashboard.',
+      'Built a custom Laravel ERP with HRM modules, Stripe payment gateway integration, and Laravel Sanctum API authentication, with optimized MySQL schemas, migrations, and seeders.',
     myContribution:
-      'Developed Node.js REST API endpoints for user authentication, checkpoint scan validation, points accounting, and leaderboard aggregation. Built Next.js frontend views connecting user flows with real-time analytics dashboards.',
+      'Built ERP modules including HRM for Radisson BLU Islamabad, integrated Stripe payments, and implemented Laravel Sanctum authentication for SPA and mobile integrations.',
     features: [
-      'Location-Based QR Checkpoint Discovery & Validation',
-      'Explorer Points & Live Weekly Leaderboard System',
-      'One-Time Reward Validation per Checkpoint for Fair Competition',
-      'Administrative Location Telemetry & Scan Analytics Dashboard',
-      'Responsive Mobile-Optimized Explorer UI & Web Portal'
+      'HRM Module & Employee Management',
+      'Stripe Payment Gateway Integration',
+      'Laravel Sanctum API Authentication',
+      'Optimized MySQL Database Schemas',
+      'Custom Business Workflows'
     ],
     stackGrouped: {
-      'Backend & API': ['Node.js API'],
-      'Frontend': ['Next.js'],
-      'Features': ['QR System', 'Analytics Telemetry', 'Leaderboards']
+      'Backend': ['Laravel', 'PHP'],
+      'Database': ['MySQL'],
+      'Integrations': ['Stripe', 'Laravel Sanctum']
     },
-    stack: ['Node.js API', 'Next.js', 'QR System', 'Analytics'],
-    gallery: [
-      { src: `${base}portfolio-assets/codehunter/codehunter-home.png`, caption: 'CodeHunter Location Discovery & Scan Analytics Dashboard' },
-    ]
+    stack: ['Laravel', 'PHP', 'MySQL', 'Stripe', 'Laravel Sanctum'],
+    gallery: []
   },
   {
-    id: 'pikup',
-    title: 'Pikup',
+    id: 'gsims',
+    title: 'GoMobile SIMS (GSIMS) — School Information Management System',
     number: '02',
-    category: 'Restaurant SaaS',
-    tagline: 'Multi-vendor restaurant SaaS — customer, restaurant & delivery apps',
-    url: 'https://pikup.site/',
-    heroImage: `${base}portfolio-assets/pikup/pikup-home.png`,
-    thumbnail: `${base}portfolio-assets/pikup/pikup-home.png`,
+    category: 'Education SaaS',
+    tagline: 'School management system — Reports and LMS AI modules built end-to-end',
+    url: 'https://gsims.tech/login',
     overview:
-      'Pikup is a multi-vendor restaurant SaaS platform — a multi-tenant API powering customer, restaurant and delivery-partner apps for food delivery, with table reservations, commission-based restaurant onboarding and GPS-based live order tracking.',
+      'GoMobile SIMS (GSIMS) is a comprehensive Laravel-based school management platform covering student management, examinations, academics, and finance, with an LMS and CBA modules.',
     productWorkflow:
-      'Customers browse restaurants and place orders, restaurants manage menus and incoming orders, and delivery partners pick up and deliver — with live GPS order tracking across the whole multi-role app ecosystem.',
+      'Schools manage students, examinations, academics, and finance in one platform. Teachers and staff use the Reports module for scores, report cards, broadsheets, and transcripts, and the LMS AI module for AI-powered question generation and automated answer-sheet grading.',
     problem:
-      'Restaurants and food-delivery operators needed one platform to run customer ordering, restaurant management and delivery tracking — without juggling separate tools.',
+      'Schools needed one system to run student management, examinations, academics, and finance — with reports and AI-assisted learning tools that actually fit how schools work.',
     solution:
-      'Built a multi-tenant SaaS REST API powering the customer, restaurant and delivery-partner apps, with table reservations, commission-based restaurant onboarding at scale, and GPS-based live order tracking across a distributed, multi-role ecosystem.',
+      'Maintained and enhanced the Laravel platform by building new features and reports across student management, examinations, academics, and finance, and implemented AI-powered question generation and automated answer-sheet grading using DeepSeek AI, OpenAI ChatGPT, and Grok.',
     myContribution:
-      'Built the multi-tenant SaaS REST API for customer, restaurant and delivery-partner apps. Implemented table reservations, commission-based restaurant onboarding and GPS-based live order tracking.',
+      'Built the Reports module and the LMS AI module completely by myself, and also worked on the Finance and Profiles modules, using Laravel, jQuery, JavaScript, and AI API implementation.',
     features: [
-      'Multi-Tenant SaaS REST API',
-      'Customer, Restaurant & Delivery-Partner Apps',
-      'Table Reservations',
-      'Commission-Based Restaurant Onboarding',
-      'GPS-Based Live Order Tracking'
+      'Reports Module — Scores, Report Cards, Broadsheets, Transcripts',
+      'LMS AI Module — AI Question Generation & Automated Answer-Sheet Grading',
+      'Student, Examination & Academic Management',
+      'Finance Module',
+      'AI Integration — DeepSeek, OpenAI ChatGPT, Grok'
     ],
     stackGrouped: {
-      'Backend & API': ['Node.js API'],
-      'Frontend': ['Next.js'],
-      'Styling': ['Tailwind CSS']
+      'Backend': ['Laravel', 'PHP'],
+      'Frontend': ['jQuery', 'JavaScript'],
+      'Database': ['MySQL'],
+      'AI': ['DeepSeek', 'OpenAI', 'Grok']
     },
-    stack: ['Node.js API', 'Next.js', 'Tailwind CSS', 'REST APIs'],
-    gallery: [
-      { src: `${base}portfolio-assets/pikup/pikup-home.png`, caption: 'Pikup Food Delivery — Customer, Restaurant & Delivery Apps' },
-    ]
+    stack: ['Laravel', 'jQuery', 'JavaScript', 'MySQL', 'AI Integration'],
+    gallery: []
   },
   {
-    id: 'napa-stores',
-    title: 'Napa Stores',
+    id: 'myworld',
+    title: 'MyWorld — Site Survey Application',
     number: '03',
-    category: 'Retail E-Commerce',
-    tagline: 'Multi-language international retail storefront & checkout platform',
-    url: 'https://napa-stores.com/',
-    heroImage: `${base}portfolio-assets/napa-stores/napa-home.png`,
-    thumbnail: `${base}portfolio-assets/napa-stores/napa-home.png`,
+    category: 'Field Force SaaS',
+    tagline: 'B2B field force management and survey platform with live location tracking',
+    url: 'https://myworldapp.it/login',
     overview:
-      'Napa Stores is an international multi-language retail e-commerce platform offering product catalog browsing, localized pricing, dynamic storefronts, and customer order management.',
+      'MyWorld is a B2B field force management and survey platform for managing companies, users, destinations, schedules, and custom surveys, with location tracking and route monitoring.',
     productWorkflow:
-      'Shoppers browse product categories, select localized language options (English, Arabic, Kurdish/CKB), add items to their shopping cart, and complete orders through a streamlined web storefront. Administrators manage inventory and order fulfillment via Laravel backend tools.',
+      'Companies manage users, destinations, schedules, and custom surveys. Field teams carry out site surveys on location, and managers follow their visits and routes live, with survey and field-visit analytics.',
     problem:
-      'A multi-regional retail brand needed a unified web store capable of serving customers across distinct linguistic regions with fast page loads and simple catalog management.',
+      'Field force operations needed one platform to run companies, users, destinations, schedules, and surveys — with real-time visibility of where field teams are and what they surveyed.',
     solution:
-      'Engineered a robust Laravel application with Bootstrap frontend templates. Implemented full RTL/LTR internationalization switcher (EN/AR/CKB), dynamic database query optimization, and localized currency handling.',
+      'Developed a B2B field force management and survey platform with Google Maps and Firebase integrations for location tracking and route monitoring, along with comprehensive survey and field-visit analytics.',
     myContribution:
-      'Developed Laravel backend controllers, database migrations, localized route structures, and integrated Bootstrap responsive layouts for retail storefront views.',
+      'Developed the survey application: B2B field force management for companies, users, destinations, schedules, and custom surveys, with Google Maps and Firebase location tracking and route monitoring.',
     features: [
-      'Multi-Language Localization Engine (English, Arabic, Kurdish/CKB)',
-      'Product Storefront & Category Management System',
-      'Shopping Cart & Customer Order Checkout Flow',
-      'Customer Support & Business Contact Portal',
-      'Bootstrap Responsive Web Storefront'
+      'Companies, Users, Destinations & Schedules Management',
+      'Custom Surveys & Field-Visit Analytics',
+      'Real-Time Location Tracking (Google Maps)',
+      'Route Monitoring (Firebase)',
+      'B2B Field Force Management'
     ],
     stackGrouped: {
       'Backend': ['Laravel', 'PHP'],
-      'Frontend': ['Bootstrap', 'Blade'],
-      'Database': ['MySQL']
+      'Frontend': ['Vue.js', 'JavaScript'],
+      'Integrations': ['Google Maps', 'Firebase']
     },
-    stack: ['Laravel', 'Bootstrap', 'PHP', 'MySQL', 'Multi-Language'],
-    gallery: [
-      { src: `${base}portfolio-assets/napa-stores/napa-home.png`, caption: 'Napa Stores Storefront & Multi-Language Switching Interface' },
-    ]
+    stack: ['Laravel', 'Vue.js', 'Google Maps', 'Firebase', 'REST APIs'],
+    gallery: []
   },
   {
-    id: 'wecares',
-    title: 'WECARES Store',
+    id: 'interapptive',
+    title: 'Interapptive — News Platform Redesign',
     number: '04',
-    category: 'Healthcare E-Commerce',
-    tagline: 'All-in-one healthcare products, subscriptions & wellness booking portal',
-    url: 'https://wecares.store/',
-    heroImage: `${base}portfolio-assets/wecares/wecares-home.png`,
-    thumbnail: `${base}portfolio-assets/wecares/wecares-home.png`,
+    category: 'News Platform',
+    tagline: '16-module news platform redesign — Laravel, Inertia.js, and Vue',
+    url: 'https://redesign.interapptive.news/',
     overview:
-      'WECARES is a comprehensive digital healthcare and wellness marketplace based in the UAE. It connects consumers with medical supplies, health services, subscriptions, and rapid delivery options.',
+      'Interapptive is a large-scale news platform redesign with 16 modules, rebuilt with a modular Laravel backend and a Vue frontend.',
     productWorkflow:
-      'Users search for pharmaceutical and wellness products, select healthcare subscription plans, schedule home care services, and place orders with express delivery options in UAE. The platform provides Arabic, English, and Chinese language toggles.',
+      'Editors and readers use the redesigned news platform across its 16 modules, with new features added, bugs fixed, and ongoing maintenance keeping the Laravel backend and Vue frontend working together smoothly.',
     problem:
-      'Healthcare consumers required a single trusted platform to order medical products, manage recurring wellness subscriptions, and access verified care services.',
+      'A large-scale news product needed a redesign across 16 modules, with a clean, modular structure between the backend and the frontend.',
     solution:
-      'Architected a Laravel backend with responsive Bootstrap frontend components. Built medical product catalog indexing, multi-lingual translation layers, and express delivery logistics integration.',
+      'Contributed to the large-scale product with 16 modules using Laravel, Inertia.js, and Vue (Composition API), developing new features, fixing bugs, and handling ongoing maintenance across backend and frontend.',
     myContribution:
-      'Built Laravel backend logic for product search, order handling, service booking structures, and responsive multi-lingual layout implementations.',
+      'Developed new features, fixed bugs, and handled ongoing maintenance across backend and frontend, ensuring smooth integration and modular structure between the Laravel backend and Vue frontend.',
     features: [
-      'Healthcare & Medical Supply Product Catalog',
-      'Wellness Service & Appointment Booking Engine',
-      'Multi-Language Localization (Arabic, English, Chinese)',
-      'Express Delivery & Order Management',
-      'Bootstrap & Responsive UI Architecture'
+      '16-Module News Platform Redesign',
+      'Modular Laravel Backend & Vue Frontend',
+      'New Features & Ongoing Maintenance',
+      'Inertia.js Integration',
+      'Vue Composition API'
     ],
     stackGrouped: {
       'Backend': ['Laravel', 'PHP'],
-      'Frontend': ['Bootstrap'],
+      'Frontend': ['Vue.js', 'Inertia.js'],
       'Database': ['MySQL']
     },
-    stack: ['Laravel', 'Bootstrap', 'PHP', 'MySQL', 'Healthcare API'],
-    gallery: [
-      { src: `${base}portfolio-assets/wecares/wecares-home.png`, caption: 'WECARES Healthcare Storefront & Medical Service Marketplace' },
-    ]
+    stack: ['Laravel', 'Inertia.js', 'Vue.js', 'MySQL', 'REST APIs'],
+    gallery: []
   },
   {
-    id: 'forall-doctors',
-    title: 'ForAllDoctors (FAD)',
+    id: 'flow-adplayon',
+    title: 'FLOW – ADPLAYON',
     number: '05',
-    category: 'Healthcare Portal',
-    tagline: 'Physician portal & medical professional networking community',
-    url: 'https://foralldoctors.com/',
-    heroImage: `${base}portfolio-assets/forall-doctors/forall-doctors-home.png`,
-    thumbnail: `${base}portfolio-assets/forall-doctors/forall-doctors-home.png`,
+    category: 'B2B SaaS / Marketing Analytics',
+    tagline: 'Multi-tenant B2B SaaS marketing attribution and analytics platform',
+    url: 'https://flow.adplayon.com/',
     overview:
-      'ForAllDoctors (FAD) is a specialized digital platform designed for healthcare professionals, providing clinical resources, medical practitioner tools, specialty articles, and professional community workflows.',
+      'FLOW – ADPLAYON is a multi-tenant B2B SaaS marketing attribution and analytics platform, with conversion tracking, marketing system integrations, and fraud detection.',
     productWorkflow:
-      'Doctors and healthcare practitioners log in to access specialty clinical topics, professional resources, interactive medical calculators, and peer networking updates via an intuitive Next.js frontend interface.',
+      'Marketing teams track conversions, connect their marketing systems, and review attribution and analytics across tenants, while fraud detection flags suspicious activity and performance is optimized.',
     problem:
-      'Medical professionals needed a clean, secure digital portal dedicated strictly to clinical content, practitioner updates, and specialized healthcare tools.',
+      'B2B marketers needed one multi-tenant platform to attribute conversions correctly, connect marketing systems, and detect fraud — without juggling separate tools.',
     solution:
-      'Engineered an API-driven Next.js application backed by a Node.js backend. Implemented Ant Design UI components, structured content indexing, and specialized user account dashboards.',
+      'Developed and maintained the multi-tenant platform by implementing conversion tracking, integrating marketing systems, building fraud detection capabilities, and optimizing platform performance.',
     myContribution:
-      'Developed Node.js REST API endpoints for user authorization, resource management, and Next.js frontend component integration.',
+      'Implemented conversion tracking, integrated marketing systems, built fraud detection capabilities, and optimized platform performance.',
     features: [
-      'Medical Professional Resource & Content Portal',
-      'Specialty Clinical Topic Categorization',
-      'Physician Community & Account Dashboard',
-      'Ant Design UI Components',
-      'API-Driven Next.js Architecture'
-    ],
-    stackGrouped: {
-      'Backend & API': ['Node.js API'],
-      'Frontend': ['Next.js'],
-      'UI Library': ['Ant Design']
-    },
-    stack: ['Node.js API', 'Next.js', 'Ant Design', 'Healthcare Portal'],
-    gallery: [
-      { src: `${base}portfolio-assets/forall-doctors/forall-doctors-home.png`, caption: 'ForAllDoctors Physician Portal & Resource Dashboard' },
-    ]
-  },
-  {
-    id: 'borrowmate',
-    title: 'BorrowMate',
-    number: '06',
-    category: 'Rental Marketplace',
-    tagline: 'Multi-vendor rental marketplace — tools, electronics, property & event gear',
-    url: 'https://borrowmate.heydigital.com.au',
-    heroImage: `${base}borrowmate/1.png`,
-    thumbnail: `${base}borrowmate/1.png`,
-    overview:
-      'BorrowMate is a multi-vendor rental marketplace — a multi-category platform for renting tools, electronics, property and event gear, with search, booking and wishlist, Till Payments for transactions, Weavy for real-time chat and ConnectID for digital identity verification.',
-    productWorkflow:
-      'Users search and book items across categories, owners list their items, and payments, live chat and identity verification run inside the platform — secure peer-to-peer commerce at national scale.',
-    problem:
-      'Renting tools, electronics, property and event gear peer-to-peer needed one trusted marketplace — with search, booking, secure payments, live chat and identity checks in one place.',
-    solution:
-      'Built the backend and frontend for a multi-category rental marketplace with search, booking and wishlist across the platform, integrating Till Payments for transactions, Weavy for real-time chat and ConnectID for digital identity verification.',
-    myContribution:
-      'Built the backend and frontend for the rental marketplace. Implemented search, booking and wishlist, and integrated Till Payments, Weavy chat and ConnectID identity verification.',
-    features: [
-      'Multi-Category Rental Marketplace',
-      'Search, Booking & Wishlist',
-      'Till Payments Integration',
-      'Weavy Real-Time Chat',
-      'ConnectID Identity Verification'
+      'Multi-Tenant B2B SaaS Architecture',
+      'Conversion Tracking & Marketing Attribution',
+      'Marketing System Integrations',
+      'Fraud Detection',
+      'Performance Optimization'
     ],
     stackGrouped: {
       'Backend': ['Laravel', 'PHP'],
-      'Frontend': ['Vue.js'],
-      'Database': ['MySQL']
+      'Database': ['MySQL', 'PostgreSQL'],
+      'Features': ['Conversion Tracking', 'Fraud Detection', 'Analytics']
     },
-    stack: ['Laravel', 'Vue.js', 'MySQL', 'REST APIs'],
-  },
-  {
-    id: 'islegit',
-    title: 'IcLegit',
-    number: '07',
-    category: 'Verification Tool',
-    tagline: 'High-throughput verification signal & vendor legitimacy tool',
-    url: 'http://isitlegit.co/',
-    heroImage: `${base}islegit/1.png`,
-    thumbnail: `${base}islegit/1.png`,
-    overview:
-      'IcLegit is a verification platform designed for checking and reviewing vendor legitimacy signals through an accelerated automated workflow.',
-    productWorkflow:
-      'Verification staff enter entity identifiers, trigger automated background checks, and inspect consolidated trust analytics through structured result dashboards.',
-    problem:
-      'Business verification teams needed a high-throughput platform to aggregate multiple verification signals and evaluate vendor legitimacy seamlessly.',
-    solution:
-      'Engineered an API-driven analytical backend using Laravel and custom webhooks. Designed normalized data pipelines to ingest external verification endpoints concurrently with asynchronous worker queues.',
-    myContribution:
-      'Engineered Laravel API controllers, webhook ingest pipeline handlers, and administrative result review views.',
-    features: [
-      'Automated Entity Verification Ingestion Pipeline',
-      'Real-Time Signal Aggregation Dashboard',
-      'Asynchronous Worker Queue Processing',
-      'Structured Administrative Compliance Reporting'
-    ],
-    stackGrouped: {
-      'Backend': ['Laravel', 'PHP'],
-      'Database': ['MySQL'],
-      'Integrations': ['REST APIs', 'Queue Processing']
-    },
-    stack: ['Laravel', 'REST APIs', 'MySQL', 'Queue Processing'],
-  },
-  {
-    id: 'gifted-taxi',
-    title: 'Gifted Taxi & Tours',
-    number: '08',
-    category: 'Transport & Booking',
-    tagline: 'Customer transport reservation & automated tour booking engine',
-    url: 'https://giftedtaxiandtours.com',
-    heroImage: `${base}gifted-texi/1.png`,
-    thumbnail: `${base}gifted-texi/1.png`,
-    overview:
-      'Gifted Taxi & Tours is a booking-oriented platform for transport and tour services, supporting route discovery, pricing matrices, and direct customer reservations.',
-    productWorkflow:
-      'Customers select tour destinations, enter pickup locations, calculate travel quotes, and submit instant online booking inquiries.',
-    problem:
-      'A regional transport company required an automated customer reservation and dispatch engine capable of real-time route discovery and quote calculation.',
-    solution:
-      'Developed a custom Laravel booking platform with optimized geolocation query handlers, dynamic pricing matrix algorithms, and mobile-responsive customer inquiry UI.',
-    myContribution:
-      'Built Laravel booking controllers, pricing matrix algorithms, and customer reservation templates.',
-    features: [
-      'Interactive Tour & Transport Reservation Engine',
-      'Dynamic Pricing & Distance Calculation Matrix',
-      'Automated Customer Dispatch Notifications',
-      'Mobile-Optimized Service Inquiry Interface'
-    ],
-    stackGrouped: {
-      'Backend': ['Laravel', 'PHP'],
-      'Database': ['MySQL'],
-      'UX': ['Responsive Web']
-    },
-    stack: ['Laravel', 'MySQL', 'REST APIs', 'Responsive UX'],
-  },
-  {
-    id: 'hosting-panel',
-    title: 'Hosting Panel',
-    number: '09',
-    category: 'Admin Platform',
-    tagline: 'Consolidated infrastructure telemetry & hosting admin control panel',
-    url: 'https://hpanel.pixelz360.com.au/',
-    heroImage: `${base}hosting-panel/1.png`,
-    thumbnail: `${base}hosting-panel/1.png`,
-    overview:
-      'Hosting Panel is an administrative control interface for managing hosting accounts, domain assets, bandwidth utilization metrics, and operational workflows.',
-    productWorkflow:
-      'System administrators track active hosting accounts, monitor server resource utilization graphs, and manage customer billing records from a single unified portal.',
-    problem:
-      'Infrastructure administrators lacked a consolidated control panel for provisioning hosting accounts, tracking bandwidth metrics, and handling customer domain assets.',
-    solution:
-      'Built a dashboard application leveraging Laravel architecture. Designed compact, low-latency UI components for server asset management, billing integration, and system status telemetry.',
-    myContribution:
-      'Developed administrative dashboard components, server asset tracking databases, and customer management flows.',
-    features: [
-      'Infrastructure Account Provisioning & Resource Tracking',
-      'Low-Latency Server Telemetry Dashboard',
-      'Customer Asset & Billing Management',
-      'Compact Administrator UI Architecture'
-    ],
-    stackGrouped: {
-      'Backend': ['Laravel', 'PHP'],
-      'Database': ['MySQL'],
-      'Interface': ['Admin Portal']
-    },
-    stack: ['Laravel', 'MySQL', 'Admin Architecture'],
-  },
-  {
-    id: 'blog-platform',
-    title: 'Blog Platform',
-    number: '10',
-    category: 'Publishing CMS',
-    tagline: 'Decoupled publishing engine with rich media rendering & SEO schemas',
-    github: 'https://github.com/jhanzaibgithub/Blog-site-Vue-js-Laravel.git',
-    heroImage: `${base}blog_site/1.png`,
-    thumbnail: `${base}blog_site/1.png`,
-    overview:
-      'Blog Platform is an open-source content management system featuring structured publishing workflows, editorial post management, and server-rendered reading templates.',
-    productWorkflow:
-      'Content creators draft and schedule blog posts through a rich administrative editor, while public visitors enjoy clean, fast-loading article reading screens.',
-    problem:
-      'Required an extensible publishing system with granular access delegation, rich media rendering, and SEO-optimized server rendering.',
-    solution:
-      'Decoupled publishing engine built with Laravel and Blade templates. Implemented optimized content caching layers, dynamic slug routing, and structured JSON-LD schema generation.',
-    myContribution:
-      'Created Laravel content publishing APIs, Blade template layouts, dynamic routing engines, and open-source GitHub codebase.',
-    features: [
-      'Structured Editorial Post & Category Publishing Engine',
-      'SEO Caching & Dynamic Schema Generation',
-      'Granular Admin & Writer Role Delegation',
-      'Open-Source Codebase Available on GitHub'
-    ],
-    stackGrouped: {
-      'Backend': ['Laravel', 'PHP'],
-      'Frontend': ['Blade Templates', 'Vue.js'],
-      'Database': ['MySQL']
-    },
-    stack: ['Laravel', 'MySQL', 'Blade', 'SEO Architecture'],
-  },
-  {
-    id: 'domain-generator',
-    title: 'Domain Name Generator',
-    number: '11',
-    category: 'Web Tool',
-    tagline: 'Asynchronous WHOIS availability lookup & domain idea discovery tool',
-    url: 'https://3sname.com/',
-    heroImage: `${base}domain-name-generater/1.png`,
-    thumbnail: `${base}domain-name-generater/1.png`,
-    overview:
-      'Domain Name Generator is a high-speed branding tool for generating brandable domain name combinations and performing instant availability checks.',
-    productWorkflow:
-      'Users enter keyword combinations, view real-time domain availability statuses via concurrent WHOIS API checks, and select viable domain options without page refreshes.',
-    problem:
-      'Branding agencies required a rapid-fire domain availability and combination lookup engine with sub-second response times.',
-    solution:
-      'Built a lightweight, asynchronous lookup engine combining Laravel micro-endpoints with vanilla JavaScript client-side rendering and WHOIS API integrations.',
-    myContribution:
-      'Developed WHOIS API lookup handlers, client-side asynchronous JavaScript fetch routines, and minimal UI workflow.',
-    features: [
-      'Asynchronous Domain Combination Generator',
-      'Concurrent WHOIS Availability API Lookup Engine',
-      'Zero-Page-Refresh Instant Results Interface',
-      'Lightweight High-Speed Application Architecture'
-    ],
-    stackGrouped: {
-      'Backend': ['Laravel', 'PHP'],
-      'Frontend': ['JavaScript'],
-      'API': ['WHOIS API Integration']
-    },
-    stack: ['Laravel', 'JavaScript', 'WHOIS API', 'Async Fetch'],
+    stack: ['Laravel', 'MySQL', 'PostgreSQL', 'REST APIs', 'Docker'],
+    gallery: []
   },
 ];
 
@@ -419,7 +206,7 @@ onMounted(() => {
       <span class="section-label">Selected Work</span>
       <h2 class="section-heading">Featured <em>case studies</em></h2>
       <p class="section-subtext">
-        Production applications spanning SaaS, marketplaces, e-commerce, logistics, fintech, and healthcare — analyzed &amp; built for performance.
+        Production applications spanning ERP, education, field force, news, and marketing analytics — built with Laravel, Vue.js, and MySQL.
       </p>
     </div>
 
@@ -430,7 +217,7 @@ onMounted(() => {
         class="project-item reveal"
         :class="{ alt: index % 2 === 1 }"
       >
-        <div class="project-visual" @click="openCaseStudy(project)" role="button" tabindex="0">
+        <div v-if="project.thumbnail" class="project-visual" @click="openCaseStudy(project)" role="button" tabindex="0">
           <img
             :src="project.thumbnail"
             :alt="`${project.title} — project preview`"
@@ -496,17 +283,6 @@ onMounted(() => {
           </div>
         </div>
       </article>
-    </div>
-
-    <div class="projects-more">
-      <a
-        class="btn btn-outline"
-        href="https://www.upwork.com/freelancers/~017d9280669d695f18?viewMode=1&mp_source=share"
-        target="_blank"
-        rel="noreferrer"
-      >
-        View Upwork Profile &amp; Client Feedback →
-      </a>
     </div>
 
     <ProjectCaseStudyModal

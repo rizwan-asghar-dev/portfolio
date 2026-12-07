@@ -7,26 +7,27 @@ const categories = [
   {
     title: 'Backend',
     tiers: [
-      { label: 'Primary', tier: 'primary', skills: ['Laravel', 'PHP', 'REST APIs', 'Stripe Integration', 'Node.js', 'Express.js'] },
+      { label: 'Primary', tier: 'primary', skills: ['Laravel', 'PHP', 'REST APIs', 'Payment Gateways / Stripe', 'Laravel Sanctum', 'Enterprise Resource Planning (ERP)'] },
     ],
   },
   {
     title: 'Frontend',
     tiers: [
-      { label: 'Primary', tier: 'primary', skills: ['JavaScript', 'Next.js', 'Vue.js', 'React', 'Tailwind CSS', 'Bootstrap', 'HTML5', 'CSS3'] },
+      { label: 'Primary', tier: 'primary', skills: ['JavaScript', 'jQuery', 'AJAX', 'Vue.js', 'Inertia.js', 'Bootstrap', 'HTML5', 'CSS'] },
     ],
   },
   {
-    title: 'Database',
+    title: 'Database & Integrations',
     tiers: [
-      { label: 'Primary', tier: 'primary', skills: ['MySQL', 'MongoDB', 'Firebase', 'PostgreSQL', 'Redis'] },
+      { label: 'Primary', tier: 'primary', skills: ['MySQL', 'PostgreSQL', 'Firebase', 'Google Maps'] },
+      { label: 'Proficient', tier: 'secondary', skills: ['Artificial Intelligence (AI)', 'Cursor AI'] },
     ],
   },
   {
-    title: 'DevOps & Hosting',
+    title: 'DevOps & Practices',
     tiers: [
-      { label: 'Primary', tier: 'primary', skills: ['cPanel / WHM / Plesk', 'Git', 'Docker', 'CI/CD Pipelines'] },
-      { label: 'Proficient', tier: 'secondary', skills: ['Cloud Hosting'] },
+      { label: 'Primary', tier: 'primary', skills: ['Git', 'Docker', 'CI/CD Pipelines'] },
+      { label: 'Proficient', tier: 'secondary', skills: ['Full-Stack Development', 'Object-Oriented Programming (OOP)'] },
     ],
   },
 ];

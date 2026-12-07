@@ -17,12 +17,12 @@ const steps = [
   {
     number: '03',
     title: 'Agile Engineering',
-    desc: 'Clean code execution with modular Vue/React components and decoupled Laravel/Node.js backends. Test-driven & peer-reviewed.',
+    desc: 'Clean code execution with modular Vue.js/Inertia.js components and decoupled Laravel backends. Test-driven & peer-reviewed.',
   },
   {
     number: '04',
     title: 'DevOps & Maintenance',
-    desc: 'Containerized deployment on production infrastructure (WHM/Plesk/Docker). Continuous monitoring, logging, and comprehensive docs.',
+    desc: 'Containerized deployment with Docker and CI/CD. Continuous monitoring, logging, and comprehensive docs.',
   },
 ];
 

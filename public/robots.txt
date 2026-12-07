@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jhanzaibgithub.github.io/jahanzaibzafar/sitemap.xml
+Sitemap: https://rizwan-asghar-dev.github.io/portfolio/sitemap.xml

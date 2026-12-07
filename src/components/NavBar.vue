@@ -8,14 +8,13 @@ let ticking = false;
 let observer;
 
 const base = import.meta.env.BASE_URL;
-const cvUrl = `${base}jahanzaib-developer.pdf`;
+const cvUrl = `${base}muhammad-rizwan-developer.pdf`;
 
 const links = [
   ['home', 'Home'],
   ['about', 'About'],
   ['process', 'Process'],
   ['projects', 'Work'],
-  ['testimonials', 'Reviews'],
   ['skills', 'Skills'],
   ['experience', 'Experience'],
   ['contact', 'Contact'],
@@ -60,9 +59,9 @@ onBeforeUnmount(() => {
 <template>
   <header class="navbar" :class="{ 'is-scrolled': isScrolled }" role="banner">
     <div class="navbar-inner">
-      <a class="logo" href="#home" @click.prevent="goTo('home')" aria-label="Jahanzaib Zafar — home">
-        <span class="logo-mark">JZ</span>
-        <span>Jahanzaib Zafar</span>
+      <a class="logo" href="#home" @click.prevent="goTo('home')" aria-label="Muhammad Rizwan — home">
+        <span class="logo-mark">MR</span>
+        <span>Muhammad Rizwan</span>
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
@@ -79,7 +78,7 @@ onBeforeUnmount(() => {
       </nav>
 
       <div class="nav-actions">
-        <a class="btn btn-outline nav-cv-btn" :href="cvUrl" download="Jahanzaib-Zafar-CV.pdf">Download CV</a>
+        <a class="btn btn-outline nav-cv-btn" :href="cvUrl" download="Muhammad-Rizwan-CV.pdf">Download CV</a>
         <button class="btn btn-primary nav-cta" @click="goTo('contact')">Get in Touch</button>
       </div>
 
@@ -103,7 +102,7 @@ onBeforeUnmount(() => {
       >
         {{ label }}
       </a>
-      <a class="mobile-cv-cta" :href="cvUrl" download="Jahanzaib-Zafar-CV.pdf">↓ Download CV</a>
+      <a class="mobile-cv-cta" :href="cvUrl" download="Muhammad-Rizwan-CV.pdf">↓ Download CV</a>
       <a class="mobile-cta" href="#contact" @click.prevent="goTo('contact')">Get in Touch</a>
     </nav>
   </header>

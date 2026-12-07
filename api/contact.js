@@ -49,9 +49,16 @@ export default async function handler(req, res) {
 
     const smtpHost = process.env.SMTP_HOST || 'smtp.gmail.com';
     const smtpPort = parseInt(process.env.SMTP_PORT || '465', 10);
-    const smtpUser = process.env.SMTP_USER || 'jahanzaibryk2020@gmail.com';
-    const smtpPass = process.env.SMTP_PASS || 'zaep hige jeal cdym';
-    const smtpTo = process.env.SMTP_TO || 'jahanzaibryk2020@gmail.com';
+    const smtpUser = process.env.SMTP_USER;
+    const smtpPass = process.env.SMTP_PASS;
+    const smtpTo = process.env.SMTP_TO;
+
+    if (!smtpUser || !smtpPass || !smtpTo) {
+      return res.status(500).json({
+        success: false,
+        message: 'Contact form is not configured yet. Please reach out directly via email.',
+      });
+    }
 
     const transporter = nodemailer.createTransport({
       host: smtpHost,
@@ -155,7 +162,7 @@ ${message.replace(/</g, '&lt;').replace(/>/g, '&gt;')}
                 <!-- Footer -->
                 <tr>
                   <td style="background-color: #faf7f2; padding: 20px 32px; text-align: center; border-top: 1px solid #eee8df; font-size: 12px; color: #8c857b;">
-                    Sent automatically via <strong style="color: #2B4141;">Jahanzaib Zafar Portfolio Contact Form</strong>.
+                    Sent automatically via <strong style="color: #2B4141;">Muhammad Rizwan Portfolio Contact Form</strong>.
                   </td>
                 </tr>
 

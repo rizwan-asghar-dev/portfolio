@@ -4,63 +4,48 @@ import { onMounted, ref } from 'vue';
 const sectionRef = ref(null);
 
 const stats = [
-  ['5+', 'Years Experience'],
-  ['30+', 'Projects Delivered'],
-  ['25+', 'Clients Served'],
-  ['3', 'Companies'],
+  ['2+', 'Years Experience'],
+  ['5', 'Featured Projects'],
+  ['2', 'Companies'],
+  ['1', 'Degree'],
 ];
 
 const entries = [
   {
-    range: 'October 2025 – August 2026',
-    role: 'Full Stack Developer',
-    company: 'Dcodax Technology PVT LTD',
+    range: 'February 2025 – Present',
+    role: 'Laravel Developer',
+    company: 'The Right Software, Rawalpindi',
     type: 'current',
     bullets: [
-      'Architecting scalable MERN and Laravel web applications end-to-end — from database schema design through API layer to production deployment.',
-      'Collaborating directly with enterprise clients to decompose complex business logic into robust, normalized database schemas and high-performance REST APIs.',
-      'Leading frontend development with React and Vue.js, building component-driven interfaces with state management, real-time updates, and responsive layouts.',
-      'Implementing CI/CD pipelines and containerized deployments to reduce release cycles and eliminate manual deployment errors.',
+      'Develop and maintain enterprise-grade Laravel applications across finance, e-commerce, and B2B SaaS domains, working directly with international clients to gather requirements and deliver scalable solutions.',
+      'Integrate LLMs (DeepSeek, OpenAI, Grok) into real products — including AI-powered question generation and automated answer-sheet grading in GSIMS — and integrate Meta Marketing APIs and Tune.',
+      'Built the Reports module and the LMS AI module for GSIMS completely by myself, and worked on its Finance and Profiles modules; built a site-survey app (MyWorld) with real-time location and visit tracking.',
+      'Develop and maintain FLOW – ADPLAYON, a multi-tenant B2B SaaS marketing attribution and analytics platform, with conversion tracking, marketing system integrations, and fraud detection.',
+      'Work with Docker and CI/CD pipelines, and use Cursor AI to accelerate development.',
     ],
-    tags: ['React', 'Vue.js', 'Laravel', 'Node.js', 'MongoDB', 'Firebase'],
+    tags: ['Laravel', 'PHP', 'Vue.js', 'Inertia.js', 'MySQL', 'PostgreSQL', 'Docker', 'REST APIs'],
   },
   {
-    range: 'October 2024 – September 2025',
-    role: 'Full Stack Developer',
-    company: 'Crexed Software Company',
+    range: 'January 2024 – January 2025',
+    role: 'Laravel Developer',
+    company: 'Isloo Tech, Islamabad',
     type: 'work',
     bullets: [
-      'Architected and shipped high-traffic e-commerce platforms and custom business dashboards handling thousands of daily transactions using Laravel, React.js, and MySQL.',
-      'Optimized complex SQL queries, implemented Redis caching layers, and introduced database indexing strategies — cutting average page-load times by over 40%.',
-      'Designed and integrated secure payment gateway APIs (Stripe, custom processors) and third-party accounting system integrations with full webhook handling.',
-      'Built multi-tenant admin panels with role-based access control, audit logging, and automated reporting for enterprise clients.',
-      'Mentored junior developers on Laravel best practices, code review standards, and clean architecture principles.',
+      'Built ERP modules, including HRM, for Radisson BLU Islamabad, with Stripe payments and Laravel Sanctum authentication.',
+      'Implemented real-time event listeners using Pusher for dynamic, interactive UI updates.',
+      'Designed and optimized MySQL database schemas, migrations, and seeders.',
+      'Built dynamic interfaces with HTML, CSS, JavaScript, and jQuery, and integrated third-party APIs and social media authentication.',
     ],
-    tags: ['HTML', 'CSS', 'JavaScript', 'MERN', 'Laravel', 'MySQL', 'REST APIs', 'Stripe'],
-  },
-  {
-    range: 'August 2022 – June 2024',
-    role: 'PHP / Laravel Developer',
-    company: 'Pixelz360',
-    type: 'work',
-    bullets: [
-      'Led an agile development team to design, build, and deploy enterprise-grade Laravel applications across e-commerce, hosting, and SaaS verticals.',
-      'Standardized code review workflows, database migration patterns, and architecture guidelines — reducing post-deployment defects by 25%.',
-      'Owned end-to-end server management: provisioning, SSL configuration, DNS routing, and performance tuning on cPanel/WHM and Plesk environments.',
-      'Managed direct client communication — translating ambiguous business requirements into actionable technical roadmaps with clear milestones.',
-      'Built reusable Laravel packages and Blade component libraries adopted across multiple company projects.',
-    ],
-    tags: ['HTML', 'CSS', 'Bootstrap', 'PHP', 'JavaScript', 'Laravel', 'Git', 'cPanel/WHM'],
+    tags: ['Laravel', 'PHP', 'MySQL', 'Stripe', 'Laravel Sanctum', 'Pusher', 'JavaScript', 'jQuery'],
   },
   {
     range: '2020 – 2024',
-    role: 'Bachelor of Computer Science (BCompSc)',
-    company: 'Islamia University Bahawalpur (IUB)',
+    role: 'BS Computer Science',
+    company: 'The Islamia University of Bahawalpur',
     type: 'education',
     bullets: [
-      'Completed a four-year degree in Computer Science with specialization in software engineering, relational database systems, and web technologies.',
-      'Developed full-stack academic projects spanning e-commerce platforms, content management systems, and REST API architectures.',
-      'Studied advanced algorithms, data structures, operating systems, and software design patterns.',
+      'BS Computer Science, 2020–2024, CGPA 3.71.',
+      'Studied software engineering, relational database systems, algorithms, data structures, operating systems, and web technologies.',
     ],
     tags: ['Computer Science', 'Software Engineering', 'Databases'],
   },
@@ -91,7 +76,7 @@ onMounted(() => {
       <span class="section-label">Experience</span>
       <h2 class="section-heading">Where I've <em>built &amp; shipped</em></h2>
       <p class="section-subtext">
-        Three+ years of designing systems, leading teams, and delivering production applications across enterprise, SaaS, and e-commerce.
+        2+ years of designing systems and delivering production applications across ERP, SaaS, and e-commerce.
       </p>
     </div>
 
